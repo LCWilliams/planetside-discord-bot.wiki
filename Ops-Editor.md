@@ -13,13 +13,6 @@
 1. The command will give you a list of currently active commands to edit. Choose one.
 1. Send the command.  The bot will then send you the Ops Editor (see below for individual elements).
 
-# Deleting a default
-Made a default you don't want any more?
-1. Use `/operations add` and choose the Default you want to remove.
-1. Ensure you use `Edit: TRUE` to bring up the Ops Editor.
-1. You should now see `Editing OpData for (your chosen default.bin)`
-1. Click `Delete`
-
 ## Edit Date/Time:
 Opens a view allowing you to edit the date/time.
 Please ensure you enter a valid date and time.
@@ -66,7 +59,7 @@ To make it easier to use, the bot has an Emoji Library allowing you to use short
 	ICON_GUNNER = "<:Icon_Infiltrator:795726922264215612>"
 ```
 
-## Edit Channel Info
+## Edit Channels
 Opens an view allowing you to edit the channels related to this operation.
 * Signup Channel: The name of the channel this Ops signup is posted to. If blank, the operations name is used instead.
 * Voice Channels: The name(s) of voice channels to be created for this Op. If blank, the default is used instead.
@@ -78,3 +71,9 @@ Opens an view allowing you to edit the channels related to this operation.
 * `-NoReserve*` : Disables the built in RESERVE role
 * `-Compact*` : Compact view, drastically reduce visual information.  Ideal for generic signups where you don't need to see who's signed up.
 
+# Deleting a default
+Made a default you don't want any more?
+1. Use `/operations add` and choose the Default you want to remove.
+1. Ensure you use `Edit: TRUE` to bring up the Ops Editor.
+1. You should now see `Editing OpData for (your chosen default.bin)`
+1. Click `Delete`

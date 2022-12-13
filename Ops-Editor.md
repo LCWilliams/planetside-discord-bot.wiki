@@ -12,11 +12,12 @@ A Multifunctional Editor allowing you to create, edit and delete both default an
 # Making a new Default Operation
 1. First start by using the `/operations add` command.
 1. Ensure `Edit: TRUE` to bring up the Ops Editor (If `Custom`or an invalid existing default is specified, this is always true.)
-1. Once you've filled out the remaining fields, send the command.
-1. The bot will send you a message (the Ops Editor) with buttons to edit various aspects of an Operations data (see below for individual elements), and control buttons.
-1. When ready, press `Apply/Send` to send your new operation into the wild!
-1. If you have made an error, **DO NOT** hit `Apply/Send` again, instead use Edit, documented below.
-1. If you would like to save this Ops as a default, to be used again without needing to edit it, click `New Default`: It will now show up in the list when you use `/operations add`!
+1. Once you've filled out the remaining fields, send the command. (the date/time is irrelevant when only making a default)
+1. The bot will send you a message (the Ops Editor).
+1. When ready, press `New Default` to save your Operation as a default!
+1. If you have made some errors on the default, pressing `New Default` again will overwrite them.
+1. If you wish to also send this operation as live, simply press `Apply/Send`!
+Pressing any of the control buttons does **NOT** close the Editor.  If you are done, you can dismiss the ephemeral message.
 
 # Editing an Existing Operation
 1. First start by using the `/operations edit` command.

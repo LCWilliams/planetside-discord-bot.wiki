@@ -1,8 +1,18 @@
 # Ops Editor
+A Multifunctional Editor allowing you to create, edit and delete both default and live operations!
 
-# Making a new Operation
+# Posting an Operation
 1. First start by using the `/operations add` command.
-1. Once you've filled out the fields, send the command.
+1. The command takes multiple arguments, the first being the `default` to use.  Choose the default Op!
+1. If you wish to make some changes before posting, set `edit` to `True` (see below for more information on how to edit).
+1. Use the date and time related arguments to specify the date/time.
+1. If you wish, use the optional arguments.
+1. Send!  Your operation has been sent into the wild!
+
+# Making a new Default Operation
+1. First start by using the `/operations add` command.
+1. Ensure `Edit: TRUE` to bring up the Ops Editor (If `Custom`or an invalid existing default is specified, this is always true.)
+1. Once you've filled out the remaining fields, send the command.
 1. The bot will send you a message (the Ops Editor) with buttons to edit various aspects of an Operations data (see below for individual elements), and control buttons.
 1. When ready, press `Apply/Send` to send your new operation into the wild!
 1. If you have made an error, **DO NOT** hit `Apply/Send` again, instead use Edit, documented below.

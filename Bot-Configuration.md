@@ -1,1 +1,26 @@
-Help pages for configuring the bot your way!
+Open `botData/settings.py` to edit the bot settings.
+
+Most general bot settings and their functionality are commented; the settings are split into multiple classes which can act as headers.
+
+# "Categories"
+- `BotSettings`: General bot behaviour and channels.
+- `Directories`: Directory settings used by the bot, and lock file settings.
+- `SignUps`: Signup related settings used by the bot, these are **NOT** Op defaults!
+- `Messages`: Displayed messages sent to end users, held in one place for convenient editing.
+- `Roles`: Contains Role Selectors that are used throughout the bot.
+- `CommandRestrictionLevels(Enum)`: An Enumerator that conveniently cascades restriction levels, generally to be left alone.
+
+
+# Role Restrict Levels
+
+These split discord roles into levels, while primarily for limiting command usage, they are also used to set role permissions to channels.
+	
+The code checks if role name or id matches, so you have the option to use both.
+
+## Levels explained:
+* 	Level 0	- Most major commands and admin related functionality.
+* 	Level 1	- Allowed Most Operation related commands
+* 	Level 2	- Allowed most sub-Operation related commands (EG: they can see/use Op Commanders during running events)
+* 	Level 3	- Allowed user only commands; this is the "general" member level.
+
+For ease of use, use the Enum `BotSettings.CommandRestrictionLevels.level_x.value` instead of these values directly; as the enum cascades the levels.

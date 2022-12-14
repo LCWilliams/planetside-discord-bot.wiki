@@ -18,9 +18,9 @@ These split discord roles into levels, while primarily for limiting command usag
 The code checks if role name or id matches, so you have the option to use both.
 
 ## Levels explained:
-* 	Level 0	- Most major commands and admin related functionality.
-* 	Level 1	- Allowed Most Operation related commands
-* 	Level 2	- Allowed most sub-Operation related commands (EG: they can see/use Op Commanders during running events)
-* 	Level 3	- Allowed user only commands; this is the "general" member level.
+* `Level 0` - Most major commands and admin related functionality.
+* `Level 1` - Allowed Most Operation related commands
+* `Level 2` - Allowed most sub-Operation related commands (EG: they can see/use Op Commanders during running events)
+* `Level 3` - Allowed user only commands; this is the "general" member level.
 
 For ease of use, use the Enum `BotSettings.CommandRestrictionLevels.level_x.value` instead of these values directly; as the enum cascades the levels.

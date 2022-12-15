@@ -24,3 +24,8 @@ The code checks if role name or id matches, so you have the option to use both.
 * `Level 3` - Allowed user only commands; this is the "general" member level.
 
 For ease of use, use the Enum `BotSettings.CommandRestrictionLevels.level_x.value` instead of these values directly; as the enum cascades the levels.
+
+# Op Commander
+The Operation Commander has two sets of settings.
+* Global behavioural settings are still found in `botData.settings`.
+* `DefaultChannels` : settings pertaining to default channel names are in `botData.operations`

@@ -77,10 +77,30 @@ Opens an view allowing you to edit the channels related to this operation.
 * Commands: Optional arguments that modify the behaviour of the ops.
 
 ### OPS ARGUMENTS:
-(* = Currently not fully implemented)
-* `-NoAuto*` : Disables automatic start.
-* `-NoReserve*` : Disables the built in RESERVE role
-* `-Compact*` : Compact view, drastically reduce visual information.  Ideal for generic signups where you don't need to see who's signed up.
+(Note these aren't fully implemented yet)
+The bot will always parse the arguments in lower case. However, you can type them in using whatever case makes them easier to read.
+The arguments correspond to an option which is either enabled or disabled by default (as shown below).
+
+#### Automatic Start
+Enables or Disables an Operation Commander from being automatically created at the pre-start time and automatically *starting* the Op at its designated time.
+
+**Default:** Enabled.
+
+Enable: `AutoStart` | Disable: `NoAuto`
+
+#### Use Reserve
+Whether to use the in-built reserve role, or disable it.
+
+**Default:** Enabled
+
+Enable: `ReserveOn` | Disable: `NoReserve`
+
+#### Compact View
+Compact view removes the list of signed up users and instead just displays the number of players for that role.
+
+**Default:** Disabled
+
+Enable: `compact` | Disable: `FullView`
 
 # Deleting a default
 Made a default you don't want any more?

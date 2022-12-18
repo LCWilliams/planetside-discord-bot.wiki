@@ -21,3 +21,25 @@ The `CommandRestrictionLevel` convenience enum combines the previous level.  Usi
 The bot will always use this enum over using the raw values from botSettings.
 
 This enum is also used in other places within the bot other than commands, primarily for creating channel overwrites.
+
+***
+
+# Commands & Restriction Level
+Shown as `level_x | /app_command`
+
+```
+level_3 | /user-roles (add/remove) 
+level_1 | /operations (add/edit)
+level_2 | /open-commander
+```
+
+# Channel Perms
+Overwrites are setup to behave similarly to the Enum (RE: using level_3 includes previous levels), which means using a `level_0` perm overwrite on a channel only allows those whose role is in `roleRestrict_level_0` to see/read/write/connect to the channel.
+
+## Used:
+Shown as `level_x | Where`
+```
+level_3 | commander.py - Operation Category
+level_1 | commander.py - Commander channel (commander has no restrictions in place.  Only those who can see it are able to use it).
+level_3 (read) | commander.py - Notification Channel
+```

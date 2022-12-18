@@ -40,6 +40,6 @@ Overwrites are setup to behave similarly to the Enum (RE: using level_3 includes
 Shown as `level_x | Where`
 ```
 level_3 | commander.py - Operation Category
-level_1 | commander.py - Commander channel (commander has no restrictions in place.  Only those who can see it are able to use it).
+level_2 | commander.py - Commander channel (commander has no restrictions in place.  Only those who can see it are able to use it).
 level_3 (read) | commander.py - Notification Channel
 ```

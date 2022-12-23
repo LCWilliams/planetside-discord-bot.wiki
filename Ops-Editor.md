@@ -102,6 +102,13 @@ Compact view removes the list of signed up users and instead just displays the n
 
 Enable: `compact` | Disable: `FullView`
 
+#### Soberdogs Feedback
+Pressing `DEBRIEF` on a commander will, if this option is enabled, post a new thread and send any user-sent feedback into it.  If disabled, user feedback is sent to the commander (as normal) and its NOTIF channel.
+
+**Default:** Disabled
+
+Enable: `SoberFeedback` | Disable: `NoFeedback`
+
 # Deleting a default
 Made a default you don't want any more?
 1. Use `/operations add` and choose the Default you want to remove.

@@ -87,6 +87,8 @@ Enables or Disables an Operation Commander from being automatically created at t
 
 Enable: `AutoStart` | Disable: `NoAuto`
 
+***
+
 #### Use Reserve
 Whether to use the in-built reserve role, or disable it.
 
@@ -94,12 +96,16 @@ Whether to use the in-built reserve role, or disable it.
 
 Enable: `ReserveOn` | Disable: `NoReserve`
 
+***
+
 #### Compact View
 Compact view removes the list of signed up users and instead just displays the number of players for that role.
 
 **Default:** Disabled
 
 Enable: `compact` | Disable: `FullView`
+
+***
 
 #### Soberdogs Feedback
 Pressing `DEBRIEF` on a commander will, if this option is enabled, post a new thread and send any user-sent feedback into it.  If disabled, user feedback is sent to the commander (as normal) and its NOTIF channel.

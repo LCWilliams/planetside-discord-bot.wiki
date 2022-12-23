@@ -77,7 +77,6 @@ Opens an view allowing you to edit the channels related to this operation.
 * Commands: Optional arguments that modify the behaviour of the ops.
 
 ### OPS ARGUMENTS:
-(Note these aren't fully implemented yet)
 The bot will always parse the arguments in lower case. However, you can type them in using whatever case makes them easier to read.
 The arguments correspond to an option which is either enabled or disabled by default (as shown below).
 

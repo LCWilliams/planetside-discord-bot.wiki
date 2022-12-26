@@ -9,6 +9,7 @@ A Multifunctional Editor allowing you to create, edit and delete both default an
 1. If you wish, use the optional arguments.
 1. Send!  Your operation has been sent into the wild!
 
+
 # Making a new Default Operation
 1. First start by using the `/operations add` command.
 1. Ensure `Edit: TRUE` to bring up the Ops Editor (If `Custom`or an invalid existing default is specified, this is always true.)
@@ -17,12 +18,18 @@ A Multifunctional Editor allowing you to create, edit and delete both default an
 1. When ready, press `New Default` to save your Operation as a default!
 1. If you have made some errors on the default, pressing `New Default` again will overwrite them.
 1. If you wish to also send this operation as live, simply press `Apply/Send`!
-Pressing any of the control buttons does **NOT** close the Editor.  If you are done, you can dismiss the ephemeral message.
+Pressing any of the control buttons does **NOT** close the Editor.  If you are done, you can dismiss the Editor message.
 
 # Editing an Existing Operation
 1. First start by using the `/operations edit` command.
 1. The command will give you a list of currently active commands to edit. Choose one.
 1. Send the command.  The bot will then send you the Ops Editor (see below for individual elements).
+1. Use the buttons to edit the element(s) you wish to update.
+1. Press Send.  You should see your changes be applied!
+1. When done, press `Finish` to end the editor session and unlock the event to users.  **Failure to do this step will keep the event locked.**
+
+Editing a live Op will temporarily remove it from the Ops Managers list of Live Ops and thus, any automatically scheduled start.  
+It is re-added when you click `Finish`.
 
 ## Edit Date/Time:
 Opens a view allowing you to edit the date/time.
@@ -120,3 +127,12 @@ Made a default you don't want any more?
 1. Ensure you use `Edit: TRUE` to bring up the Ops Editor.
 1. You should now see `Editing OpData for (your chosen default.bin)`
 1. Click `Delete`
+
+# Deleting a Live Op
+Made an event you don't want any more?  Deleting it will remove it from the Ops Manager, it's saved data, and its message from the signup. 
+
+NOTE: An Operation Commander will also remove an operation once it is ended.
+1. Use `/operations edit` and choose the operation you wish to remove.
+2. When given the Op Editor, press `Delete`.
+3. You will **NOT** be prompted to confirm.  The Op will be removed immediately.
+4. Dismiss the Editor.

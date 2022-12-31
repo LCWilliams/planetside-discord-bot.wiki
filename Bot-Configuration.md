@@ -2,6 +2,10 @@ Open `botData/settings.py` to edit the bot settings.
 
 Most general bot settings and their functionality are commented; the settings are split into multiple classes which can act as headers.
 
+# DEV VALUE
+Some settings will have duplicate entries. 
+Each one will have `DEV` or `LIVE` in a comment.  Make sure that the appropriate value is used depending on the environment.
+
 # "Categories"
 - `BotSettings`: General bot behaviour and channels.
 - `Directories`: Directory settings used by the bot, and lock file settings.

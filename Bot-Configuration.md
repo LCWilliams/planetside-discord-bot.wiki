@@ -21,7 +21,7 @@ These split discord roles into levels, while primarily for limiting command usag
 	
 The code checks if role name or id matches, so you have the option to use both, EG:
 
-`roleRestrict_level_1 = ["RoleName", "0123", "987654", "AnotherRole"]
+`roleRestrict_level_1 = ["RoleName", "0123", "987654", "AnotherRole"]`
 
 ## Levels explained:
 * `Level 0` - Most major commands and admin related functionality.

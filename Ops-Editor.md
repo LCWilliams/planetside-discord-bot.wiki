@@ -1,5 +1,5 @@
-# Ops Editor
 A Multifunctional Editor allowing you to create, edit and delete both default and live operations!
+![](https://cdn.discordapp.com/attachments/1049868924709240872/1058871097405231274/image.png)
 
 # Posting an Operation
 1. First start by using the `/operations add` command.
@@ -33,7 +33,8 @@ It is re-added when you click `Finish`.
 
 ## Edit Date/Time:
 Opens a view allowing you to edit the date/time.
-Please ensure you enter a valid date and time.
+
+**Ensure you enter a valid date and time!**
 
 ## Edit Ops Info:
 Opens a view allowing you to edit information about the Ops:

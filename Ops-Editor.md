@@ -20,6 +20,14 @@ A Multifunctional Editor allowing you to create, edit and delete both default an
 1. If you wish to also send this operation as live, simply press `Apply/Send`!
 Pressing any of the control buttons does **NOT** close the Editor.  If you are done, you can dismiss the Editor message.
 
+# Editing a Default
+1. First start by using `operations add` command.
+1. Ensure `Edit: TRUE` to bring up the Ops Editor.
+1. Fill out the remaining required options and send the command.
+1. Make the required changes, then press `New Default`.  This will overwrite the old default.
+1. If you have changed the NAME; you will have to delete the old default (see [Deleting a default](https://github.com/LCWilliams/planetside-discord-bot/wiki/Ops-Editor#deleting-a-default) )
+
+
 # Editing an Existing Operation
 1. First start by using the `/operations edit` command.
 1. The command will give you a list of currently active commands to edit. Choose one.
@@ -28,8 +36,6 @@ Pressing any of the control buttons does **NOT** close the Editor.  If you are d
 1. Press Send.  You should see your changes be applied!
 1. When done, press `Finish` to end the editor session and unlock the event to users.  **Failure to do this step will keep the event locked.**
 
-Editing a live Op will temporarily remove it from the Ops Managers list of Live Ops and thus, any automatically scheduled start.  
-It is re-added when you click `Finish`.
 
 ## Edit Date/Time:
 Opens a view allowing you to edit the date/time.

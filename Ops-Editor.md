@@ -121,6 +121,15 @@ Enable: `compact` | Disable: `FullView`
 
 ***
 
+#### PS2 Event
+Sets whether this event is related to PS2 or not.  Non-PS2 events are not tracked; however are still added to user library AttendedEvents.
+
+**Default:** Enabled.
+
+Enable: `PS2Event` | Disable: `NotPS2`
+
+***
+
 #### Soberdogs Feedback
 Pressing `DEBRIEF` on a commander will, if this option is enabled, post a new thread and send any user-sent feedback into it.  If disabled, user feedback is sent to the commander (as normal) and its NOTIF channel.
 

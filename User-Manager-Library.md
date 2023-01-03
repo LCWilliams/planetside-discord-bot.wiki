@@ -6,9 +6,36 @@
 ## Admin Commands:
 Enter the following to set hidden settings; these are checked in lowercase so can be entered in any case.
 
-* Lock PS2 Character: `lockps2`  - Disables a user from changing their PS2 character name.
-* Unlock PS2 Character: `openps2` - Enables a user to change their PS2 name. (Default)
-* Lock About: `lockAbout` - Disables a user from changing their About text.
-* Unlock About: `openAbout` - Enables a user to change their About text. (Default)
-* Tracking On: `trackHistory` - Enables this users session history. (Default)
-* Tracking Off: `NoHistory` - Disables this users session history; clears it if there's any sessions saved. 
+#### PS2 Character 
+Enables or Disables the Planetside 2 character name from being changed
+
+Disable: `lockPS2` | Enable: `openPS2`
+
+Default: Enabled
+
+***
+
+#### About
+Enables or Disables the About Me text field from being changed.
+
+Disable: `lockAbout` | Enable: `openAbout`
+
+Default: Enabled
+
+***
+
+#### Session History
+Enable or disable the users session history.  If disabled, any currently saved sessions are removed.
+
+Disable: `noHistory` | Enable: `trackHistory
+
+Default: Enabled
+
+***
+
+#### Recruit
+Manually set recruit status
+
+Set: `isRecruit` | Unset: `notRecruit`
+
+Default: Unset (unless set elsewhere)

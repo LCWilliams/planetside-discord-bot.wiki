@@ -6,7 +6,7 @@ Most general bot settings and their functionality are commented; the settings ar
 Things to set up on discord and in the settings prior to launching the bot:
 
 ### `BotSettings`
-* `adminChannel` - The channel (ID) which admin related features are directed to. The bot does not make this channel, it only gets it.
+* `adminChannel` - The channel (ID) which admin related features are directed to. The bot does not make this channel, it only gets it.  Setup this channel to only be viewed by people you want to have access to these features.
 * `fallbackVoiceChat` - The channel (ID) users are moved to if other specified move channels are not found.
 
 ***

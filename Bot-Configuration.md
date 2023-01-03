@@ -9,18 +9,29 @@ Things to set up on discord and in the settings prior to launching the bot:
 * `adminChannel` - The channel which admin related features are directed to. The bot does not make this channel, it only gets it.
 * `fallbackVoiceChat` - The channel users are moved to if other specified move channels are not found.
 
+***
+
 ### `NewUsers`
 * `GateChannelID` - The channel new user join messages are sent to; this should be the "gate" channel- users do not need talk permissions.
 * `generalChannelID` - The channel where the welcome messages are sent to.
 * `RuleMsgID` - The ID of the RULES message.  The bot uses this to copy the rules.
 * `ruleChnID` - The channel the rules message is in; the bot uses this to get the rule message.
 
+***
+
+
 ### `Commander`
 * `autoMoveBackChannelID` - The channel users are moved to after an event is closed.
 * `soberFeedbackID` - The ID of the FORUM soberdogs debrief is sent to.
 
+***
+
+
 ### `Roles`
 * Ensure all the values match existing roles.
+
+***
+
 
 # DEV VALUE
 Some settings will have duplicate entries. 

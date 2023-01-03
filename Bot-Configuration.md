@@ -16,6 +16,8 @@ Things to set up on discord and in the settings prior to launching the bot:
 * `generalChannelID` - The channel (ID) where the welcome messages are sent to.
 * `RuleMsgID` - The ID of the RULES message.  The bot uses this to copy the rules.
 * `ruleChnID` - The channel ID the rules message is in; the bot uses this to get the rule message.
+* `recruitRole` - The ID of the "recruit" role; used to assign recruit status to user library (if enabled)
+* `autoAssignRoles` - List of role IDs that are always added to new users on acceptance.
 
 ***
 

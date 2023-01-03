@@ -29,8 +29,14 @@ Shown as `level_x | /app_command`
 
 ```
 level_3 | /user-roles (add/remove) 
+
 level_1 | /operations (add/edit)
+
 level_2 | /open-commander
+
+level_3 | /user-library about
+
+level_1 | /userlib_admin edit_user
 ```
 
 # Channel Perms

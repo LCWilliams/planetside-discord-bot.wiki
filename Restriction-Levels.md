@@ -27,7 +27,7 @@ This enum is also used in other places within the bot other than commands, prima
 # Commands & Restriction Level
 Each command has a restriction level, and where appropriate, ui buttons have this implemented as well.
 
-##USED
+## Used
 
 Shown as `level_x | /app_command (or file.py: class)`
 

@@ -13,7 +13,7 @@ While command permissions should still be set within discord, these roleRestrict
 Ideally, this should be configured through discord itself.  Only those with administrative privileges and the `Manage integrations` permission can edit the role permissions.
 For redundancy sake, the bot has these programmed in as guard blocks at the start of each command.
 1. Find the command you wish to alter.
-1. Find the line containing `CommandRestrictionLevels.level#.value` and change the number to your new desired result.
+1. Find the line containing `CommandRestrictionLevels.level#` and change the number to your new desired result.
 
 # CommandRestrictionLevel Enum
 The `CommandRestrictionLevel` convenience enum combines the previous level.  Using level 3 means you're including level 2, 1 and 0.
@@ -25,9 +25,15 @@ This enum is also used in other places within the bot other than commands, prima
 ***
 
 # Commands & Restriction Level
-Shown as `level_x | /app_command`
+Each command has a restriction level, and where appropriate, ui buttons have this implemented as well.
+
+##USED
+
+Shown as `level_x | /app_command (or file.py: class)`
 
 ```
+level_1 | newUser.py: btn_reject, btn_ban, btn_assignRole
+
 level_3 | /user-roles (add/remove) 
 
 level_1 | /operations (add/edit)

@@ -22,10 +22,11 @@ Pressing any of the control buttons does **NOT** close the Editor.  If you are d
 
 # Editing a Default
 1. First start by using `operations add` command.
-1. Ensure `Edit: TRUE` to bring up the Ops Editor.
-1. Fill out the remaining required options and send the command.
+1. Select the desired Default to edit.
+1. Ensure `Edit: True` to bring up the Ops Editor.
+1. Fill out the remaining required date options and send the command (Hint: If you're not posting an event after you have edited it, repeat press: 1, TAB key to fill these out quickly).
 1. Make the required changes, then press `New Default`.  This will overwrite the old default.
-1. If you have changed the NAME; you will have to delete the old default (see [Deleting a default](https://github.com/LCWilliams/planetside-discord-bot/wiki/Ops-Editor#deleting-a-default) )
+1. If you have changed the NAME, the Editor will attempt to rename it for you; however you *MAY* have to delete the old default (see [Deleting a default](https://github.com/LCWilliams/planetside-discord-bot/wiki/Ops-Editor#deleting-a-default) )
 
 
 # Editing an Existing Operation
@@ -34,7 +35,7 @@ Pressing any of the control buttons does **NOT** close the Editor.  If you are d
 1. Send the command.  The bot will then send you the Ops Editor (see below for individual elements).
 1. Use the buttons to edit the element(s) you wish to update.
 1. Press Send.  You should see your changes be applied!
-1. When done, press `Finish` to end the editor session and unlock the event to users.  **Failure to do this step will keep the event locked.**
+1. When done, press `Close` to end the editor session and unlock the event to users.  **Failure to do this step will keep the event locked.**
 
 
 ## Edit Date/Time:

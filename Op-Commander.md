@@ -12,12 +12,6 @@ If Auto Start is disabled, or you wish to start the event early, simply press `S
 
 If `AutoVC Move` is Enabled, participants currently in a voice chat when the event starts are automatically moved into the standby channel.
 
-##This Interaction Failed?
-As long as the Commander updates to show connection (and session, if tracking/ps2 event is enabled), and the buttons change to `DEBRIEF` & `END`, the event has started.
-
-###Why does this error show up?
-Discord backend has a time limit of 3 seconds for an interaction (like button presses).  If a response is not sent by this time, this error shows up.
-While the order of events could be changed to prevent this error showing up, this allows someone to spam `START` and cause issues.  Thus, keeping this small annoying red text is the safer alternative.
 
 #NOTIFICATIONS
 Commanders will periodically send a certain amount of alerts prior to an event starting; you can see how many and when these alerts will be sent under the "ALERTS" header.

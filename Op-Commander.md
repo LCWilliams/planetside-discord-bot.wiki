@@ -26,8 +26,7 @@ To see the debrief type, look under `Options` section for `Feedback`.
 After pressing `DEBRIEF`, the event is soft-closed; tracking is stopped and users are presented with a button to provide anonymised feedback.  The Debrief button is swapped for a `Download Feedback` button which will give you a text file.  
 
 **This file is not updated!**  Download the file when you are certain users are done.
-
-NOTE: A command to get the file after the operation has ended is in development.
+A command is available to download feedback files.
 
 ## Standard:
 The feedback message with the embed is sent within the `NOTIFICATIONS` channel.

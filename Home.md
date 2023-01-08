@@ -8,3 +8,4 @@ Those in blocks are installable via `pip install`
 * `apscheduler`
 * `python-dateutil`
 * `auraxium`
+* `asyncio-atexit`

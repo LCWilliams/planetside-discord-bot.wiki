@@ -63,9 +63,6 @@ The code checks if role name or id matches, so you have the option to use both, 
 * `Level 2` - Allowed most sub-Operation related commands (EG: they can see/use Op Commanders during running events)
 * `Level 3` - Allowed user only commands; this is the "general" member level.
 
-For ease of use, use the Enum `BotSettings.CommandRestrictionLevels.level_x.value` instead of these values directly; as the enum cascades the levels.
-
-# Op Commander
-The Operation Commander has two sets of settings.
-* Global behavioural settings are still found in `botData.settings`.
-* `DefaultChannels` : settings pertaining to default channel names are in `botData.operations`
+# Command Restrictions
+For ease of editing, all commands get their levels from: `botData.settings.command.CommandLimit`
+Simply edit this value to modify command level requirements. It is still recommended that these also be set up within discord.

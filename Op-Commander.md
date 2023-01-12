@@ -49,6 +49,7 @@ If AutoVC Move is enabled, users still in the event voice channels are moved to 
 Confused about the connections embed?
 
 The connections embed shows you the connection status of the event participants, with (configurable) icons in the following order:
+
 `Discord | Discord Voice | InGame* | Recruit`
  
  *Ingame will show a unique icon for invalid character, which is also shown if the event is not for PS2.

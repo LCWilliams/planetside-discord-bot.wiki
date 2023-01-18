@@ -56,3 +56,8 @@ The connections embed shows you the connection status of the event participants,
 
 ## Random 4th Icon?
 As explained above, the 4th icon is for recruits.  If a participant has this icon, it signifies they are currently set as a recruit.
+
+# SESSION
+The sessions embed shows statistics for the current session.  
+
+If the event isn't for Planetside 2, this embed isn't shown.

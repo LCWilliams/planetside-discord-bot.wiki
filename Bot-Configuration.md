@@ -1,63 +1,27 @@
-Open `botData/settings.py` to edit the bot settings.
+Very few things have been hard-coded into the bot to allow the most flexibility of operation.
 
-Most general bot settings and their functionality are commented; the settings are split into multiple classes which can act as headers.
+This does however mean there's a little setup involved.  To ensure proper functionality, roles and channels pertaining to features that are set within the settings are sanity checked:  if an invalid value is given the bot will close.
 
-# PRESETUP
-Things to set up on discord and in the settings prior to launching the bot:
+# Changing settings
+Setting file location: `botData/settings.py`.
 
-### `BotSettings`
-* `adminChannel` - The channel (ID) which admin related features are directed to. The bot does not make this channel, it only gets it.  Setup this channel to only be viewed by people you want to have access to these features.
-* `fallbackVoiceChat` - The channel (ID) users are moved to if other specified move channels are not found.
+All settings are stored in this one file, separated into data classes which effectively act as headers, and laid out in such a way that ensures there's no duplicate values.
+* BotSettings: Settings which pertain to the bot itself.  This section also houses **Bot Features**, a convenience object to en/dis-able features and have co-dependant functionality still behave.
+* Roles: All the roles used throughout the bot, including role selectors.  Direct values are mostly IDs.
+* Command Restriction Levels: An enum used by the bot for setting role restrictions, generally to be left alone.  To change the actual values, see `roleRestrict_level_#` in `Roles`.
+* Command Limit: A convenience setting section allowing you to easily change the role restriction of commands without having to edit all the commands individually.
+* Channels: The channels used by the bot.  No channel listed in this section will be created and thus MUST be created beforehand.
+* New Users: Settings pertaining to how the `NewUserCog` behaves.  This cog handles when new users join the discord.
+* Commander: Settings used by Operation Commanders; the tool used to manage and run a live operation.  Channels in this setting are dynamically created and removed per operation.
+* Signups: Settings used by operation signups (the messages users use to sign up to an event).
+* User Lib: Settings pertaining to the behaviour of the User Library feature.  The Library is a simple, self contained system for holding data of users, without relying on an external database.
+* ForFun: Settings for 'ForFun' elements; ForFun are non-serious features there 'for fun'.
+* Directories: The directory paths used by the bot.
+* Messages: Convenient class holding most forward facing messages for users, to help avoid needing to hunt down individual messages.
 
-***
+# Required Setup
+Prior to starting the bot, check the following:
+* BotSettings.features: the desired features are enabled or disabled.
+* Roles: all the roles used by the enabled features have a valid ID.
+* Channels: all channels used by the enabled features have a valid ID.
 
-### `NewUsers`
-* `GateChannelID` - The channel (ID) new user join messages are sent to; this should be the "gate" channel- users do not need talk permissions.
-* `generalChannelID` - The channel (ID) where the welcome messages are sent to.
-* `RuleMsgID` - The ID of the RULES message.  The bot uses this to copy the rules.
-* `ruleChnID` - The channel ID the rules message is in; the bot uses this to get the rule message.
-* `recruitRole` - The ID of the "recruit" role; used to assign recruit status to user library (if enabled)
-* `promotionRoleID` - The ID of the role recruit users are "promoted" to.
-* `autoAssignRoles` - List of role IDs that are always added to new users on acceptance.
-
-***
-
-
-### `Commander`
-* `autoMoveBackChannelID` - The channel (ID) users are moved to after an event is closed.
-* `soberFeedbackID` - The ID of the FORUM soberdogs debrief is sent to.
-
-***
-
-
-### `Roles`
-* Ensure all the values match existing role IDs.
-
-***
-
-# "Categories"
-- `BotSettings`: General bot behaviour and channels.
-- `Directories`: Directory settings used by the bot, and lock file settings.
-- `SignUps`: Signup related settings used by the bot, these are **NOT** Op defaults!
-- `Messages`: Displayed messages sent to end users, held in one place for convenient editing.
-- `Roles`: Contains Role Selectors that are used throughout the bot.
-- `CommandRestrictionLevels(Enum)`: An Enumerator that conveniently cascades restriction levels, generally to be left alone.
-
-
-# Role Restrict Levels
-
-These split discord roles into levels, while primarily for limiting command usage, they are also used to set role permissions to channels.
-	
-The code checks if role name or id matches, so you have the option to use both, EG:
-
-`roleRestrict_level_1 = ["RoleName", "0123", "987654", "AnotherRole"]`
-
-## Levels explained:
-* `Level 0` - Most major commands and admin related functionality.
-* `Level 1` - Allowed Most Operation related commands
-* `Level 2` - Allowed most sub-Operation related commands (EG: they can see/use Op Commanders during running events)
-* `Level 3` - Allowed user only commands; this is the "general" member level.
-
-# Command Restrictions
-For ease of editing, all commands get their levels from: `botData.settings.command.CommandLimit`
-Simply edit this value to modify command level requirements. It is still recommended that these also be set up within discord.

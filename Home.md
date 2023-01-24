@@ -9,3 +9,4 @@ Those in blocks are installable via `pip install`
 * `python-dateutil`
 * `auraxium`
 * `asyncio-atexit`
+* `matplotlib`

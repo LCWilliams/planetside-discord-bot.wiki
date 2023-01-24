@@ -1,5 +1,7 @@
 An Operation Commander is how you control your live event!
 
+![](https://cdn.discordapp.com/attachments/1049646253144809502/1067304209227186206/image.png)
+
 # Starting a Commander
 Is `autoStart` enabled?
 * Yes: Then a commander will be created for you automatically at a pre-determined time before the events start time.

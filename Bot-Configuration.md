@@ -35,11 +35,6 @@ Things to set up on discord and in the settings prior to launching the bot:
 
 ***
 
-
-# DEV VALUE
-Some settings will have duplicate entries. 
-Each one will have `DEV` or `LIVE` in a comment.  Make sure that the appropriate value is used depending on the environment.
-
 # "Categories"
 - `BotSettings`: General bot behaviour and channels.
 - `Directories`: Directory settings used by the bot, and lock file settings.

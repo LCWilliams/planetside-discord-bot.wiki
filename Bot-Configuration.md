@@ -5,6 +5,9 @@ This does however mean there's a little setup involved.  To ensure proper functi
 # Changing settings
 Setting file location: `botData/settings.py`.
 
+### Debug
+Under `BotSettings` is `bDebugEnabled`;  If this is enabled and there are invalid roles or channels, the bot will still run; however unexpected results will occur.
+
 All settings are stored in this one file, separated into data classes which effectively act as headers, and laid out in such a way that ensures there's no duplicate values.
 * **BotSettings**: Settings which pertain to the bot itself.  This section also houses **Bot Features**, a convenience object to en/dis-able features and have co-dependant functionality still behave.
 * **Roles**: All the roles used throughout the bot, including role selectors.  Direct values are mostly IDs.

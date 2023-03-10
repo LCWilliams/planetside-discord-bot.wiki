@@ -7,18 +7,13 @@ Is `autoStart` enabled?
 * Yes: Then a commander will be created for you automatically at a pre-determined time before the events start time.
 * No: Type `/open-commander`; a list of available events will be shown.  Choose the event you wish to start a commander for, then send the command!
 
-# Starting The Event
-## Autostart Enabled:
-* Simply wait for the commander to be generated for you.  Commanders are started (`settings.Commander.prestart`) minutes before the events start time (+ 5 minutes, allowing sufficient time for setup).
-* Explain?  If the preStart setting is 30 minutes, and an event is due to start at `18.00`, the commander will be created at `17.25`
+# Starting The Event 
+If Autostart is Enabled, the commander will automatically start the event at the specified time.
 
-## Manual/Early Start
-* Use the `/open-commander` command to select the event you wish to start a commander for.
-* Wait for the commander to be generated.
-* Press `START`.
+Otherwise, to manually start the event, or to start the event early, press `START`.
 
 ## Auto VC Move:
-If `AutoVC Move` is Enabled, participants currently in a voice chat when the event starts are automatically moved into the standby channel.
+If `AutoVC Move` is Enabled, participants currently in a non-event related voice chat when the event starts are automatically moved into the standby channel.
 
 
 # Notifications
@@ -36,10 +31,10 @@ After pressing `DEBRIEF`, the event is soft-closed; tracking is stopped and user
 **This file is not updated!**  Download the file when you are certain users are done.
 A command is available to download feedback files.
 
-## Standard:
+## Standard
 The feedback message with the embed is sent within the `NOTIFICATIONS` channel.
 
-## Soberdogs:
+## Soberdogs
 A new thread is created and the feedback message with embed is sent in this thread.
 
 # Ending the Event

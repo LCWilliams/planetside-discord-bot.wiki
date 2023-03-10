@@ -1,6 +1,9 @@
 # ABOUT
 (Ops Editor 2: In main branch)
+
 The Ops Editor is the tool used to create and edit operations/events, including both live and defaults.
+
+![](https://cdn.discordapp.com/attachments/1049646253144809502/1083799657576149092/image.png)
 
 ### Differences:
 1. Info/Preview:  A micro preview embed displays the current configuration, removing the need to click into each modal to see the setup.

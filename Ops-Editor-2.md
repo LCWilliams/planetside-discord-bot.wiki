@@ -125,5 +125,5 @@ Example, using `ICON_LA` for a role icon, on submission the bot will replace `IC
 	ICON_GUNNER = "<:Icon_Infiltrator:795726922264215612>"
 ```
 
-## Adding new entries
+### Adding new entries
 Open: `botData/utilityData.py` and make any changes to `EmojiLibrary` starting on line 6.

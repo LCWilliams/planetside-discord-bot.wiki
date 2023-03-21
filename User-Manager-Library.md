@@ -1,5 +1,5 @@
 # Editing a user entry
-1. Type `/edit user`.
+1. Type `/userlib_admin edit_user`. (`/edit` will also work, just ensure to select the correct command!)
 1. Choose the user you wish to edit the entry for.
 1. Using the modal, edit the properties you wish to change.
 
@@ -27,7 +27,7 @@ Default: Enabled
 #### Session History
 Enable or disable the users session history.  If disabled, any currently saved sessions are removed.
 
-Disable: `noHistory` | Enable: `trackHistory
+Disable: `noHistory` | Enable: `trackHistory`
 
 Default: Enabled
 

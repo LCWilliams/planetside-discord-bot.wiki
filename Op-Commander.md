@@ -42,6 +42,10 @@ When the event is done, simply press `END`.
 
 If AutoVC Move is enabled, users still in the event voice channels are moved to a fallback channel.
 
+The category and its contents will then be removed; followed by the event signup message.
+
+If there's no more signup messages in the channel, that signup channel is also removed.
+
 # Connections
 Confused about the connections embed?
 

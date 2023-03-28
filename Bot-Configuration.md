@@ -21,6 +21,7 @@ Under `BotSettings` is `bDebugEnabled`;  If this is enabled and there are invali
 * **Signups**: Settings used by operation signups (the messages users use to sign up to an event).
 * **User Lib**: Settings pertaining to the behaviour of the User Library feature.  The Library is a simple, self contained system for holding data of users, without relying on an external database.
 * **For Fun**: Settings for 'ForFun' elements; ForFun are non-serious features there 'for fun'.
+* **Continent Track**: Settings for the continent tracker. This also covers facility captures.
 * **Directories**: The directory paths used by the bot.
 * **Messages**: Convenient class holding most forward facing messages for users, to help avoid needing to hunt down individual messages.
 

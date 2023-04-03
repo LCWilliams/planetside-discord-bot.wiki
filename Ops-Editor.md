@@ -9,14 +9,6 @@ A Multifunctional Editor allowing you to create, edit and delete both default an
 1. If you wish, use the optional arguments.
 1. Send!  Your operation has been sent into the wild!
 
-## Timezones
-All timezones are internally stored as UTC.
-
-By default, the add command uses UTC.  You can specify a local time by using the `timezone` option.  Be aware that not all country codes will work.  Testing has yielded best results from using the Timezone Identifier (Example: `Etc/GMT+1`).
-
-See this [wikipedia page](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) for a comprehensive list of possible inputs.
-
-
 
 # Making a new Default Operation
 1. First start by using the `/operations add` command.

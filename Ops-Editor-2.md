@@ -9,6 +9,7 @@ The Ops Editor is the tool used to create and edit operations/events, including 
 1. Info/Preview:  A micro preview embed displays the current configuration, removing the need to click into each modal to see the setup.
 1. Toggles: The options toggle buttons now provide better user feedback as to the status of the option.
 1. Actions dropdown: Old action buttons swapped out for a single dropdown, enabling the user to perform multiple tasks when done.
+1. Add Ops command can take optional timezone 
 
 ## Live Vs Default
 ### Live Ops
@@ -33,6 +34,17 @@ Opening the editor is done via two commands, depending on your intended purpose:
 Use this command to:
 * Add new events using defaults.
 * Open the editor to create a new custom/default event.
+
+#### Timezones
+All timezones are internally stored as UTC.
+
+By default, this command also uses UTC.  You can specify a local time by using the `timezone` option and the result will be converted to UTC.  
+
+Be aware that not all country codes will work.  Testing has yielded best results from using the Timezone Identifier (Example: `Etc/GMT+1`).
+
+See this [wikipedia page](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) for a comprehensive list of possible inputs.
+
+
 
 ### Operations Edit
 Use this command to:

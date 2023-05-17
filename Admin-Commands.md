@@ -15,7 +15,7 @@ Running this command will trigger the bot to shutdown, with some notes:
 ## Config
 Will print the current configuration settings of the bot into the specified bot admin channel.
 
-## Roles: Add
+## Roles: New
 The command will add a user-assignable role to the available list of roles; and *can* create the role & channel.
 
 There are a few ways to run the command, and as such all parameters are optional.  In the event of overlapping parameters, the existing parameters take priority (EG: using an existing role and specifying a role name will use the existing role).
@@ -46,3 +46,17 @@ The below are optional fields that show up within the selector drop-downs if spe
 `emoji` - Use to specify the emoji string.  (Dev note: may be altered to be an emoji selector)
 
 `description` - use to provide a description for the role.  (note: 100 char limit).
+
+## Roles: remove
+This command will remove a role from the role selector menus and optionally delete the role (default: true- set to false to keep the role).
+
+The role *must* already be in the selector menus to be removed.  This also ensures no accidental removal of other roles.
+
+## Roles: manual adjustment
+The role lists were moved from `botData/settings` to `{runtime}/games_selfAssignableRoles.txt` and `{runtime}/tdkd_selfAssignableRoles.txt`, which allows them to be edited at runtime.
+
+The files use the following formatting (the deliminator `|` is changeable in settings)
+
+`role name | role ID | emoji string | description`
+
+After making adjustments to the file, use the command: `/admin refresh_roles`.

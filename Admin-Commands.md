@@ -38,7 +38,7 @@ If a channel isn't specified, channel overwrites must be done manually.
 ### Is other game
 Parameter that determines which role selector menu the new entry is added into.
 
-Default: True  - Any use of the command without changing this to false will add the role to the `other games` selectors.
+Default: True  - Any use of the command without changing this to false will add the role to the `other games` selectors.  Set to false to add a TDKD/planetside role.
 
 ### Optionals (emoji/description)
 The below are optional fields that show up within the selector drop-downs if specified.

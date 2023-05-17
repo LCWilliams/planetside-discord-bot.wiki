@@ -80,7 +80,7 @@ Besides Pingables & Players, each field **MUST** have the same number of rows.
 
 
 ### Edit Channels:
-- Signup Channel (Name of the channel the signup message is sent to)
+- Signup Channel (Name of the channel the signup message is sent to).  Leaving blank will default to using the event name.
 - Voice Channels (A list of custom voice channels for the event.  Leaving this blank will use the bot specified defaults)
 - Commands (Legacy method of setting options)
 

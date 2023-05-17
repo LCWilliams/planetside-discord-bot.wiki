@@ -43,7 +43,7 @@ Default: True  - Any use of the command without changing this to false will add 
 ### Optionals (emoji/description)
 The below are optional fields that show up within the selector drop-downs if specified.
 
-`emoji` - Use to specify the emoji string.  (Dev note: may be altered to be an emoji selector)
+`emoji` - Use to specify the emoji string.
 
 `description` - use to provide a description for the role.  (note: 100 char limit).
 
